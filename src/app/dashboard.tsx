@@ -174,5 +174,102 @@ export default function DashboardV1() {
 }
 
 const styles = StyleSheet.create({
-  
+  safe: { 
+    flex: 1, 
+    backgroundColor: '#f0f4ff' 
+  },
+  scroll: { paddingBottom: 50 },
+
+  header: {
+    flexDirection: 'row', 
+    justifyContent: 'space-between', 
+    alignItems: 'center',
+    paddingHorizontal: 22, 
+    paddingTop: 16, 
+    paddingBottom: 12,
+  },
+  greet: { 
+    fontSize: 13,
+    color: '#888', 
+    marginBottom: 2 },
+  username: { 
+    fontSize: 20, 
+    fontWeight: '800', 
+    color: '#0a0a1a' },
+  avatar: {
+    width: 44, 
+    height: 44, 
+    borderRadius: 22,
+    backgroundColor: '#007BFF', 
+    alignItems: 'center', 
+    justifyContent: 'center',
+  },
+  avatarText: { fontSize: 18, fontWeight: '700', color: '#fff' },
+
+  heroCard: {
+    backgroundColor: '#007BFF', marginHorizontal: 16, borderRadius: 24,
+    padding: 24, overflow: 'hidden', marginBottom: 16,
+  },
+  heroGlowTop: {
+    position: 'absolute', width: 200, height: 200, borderRadius: 100,
+    backgroundColor: 'rgba(255,255,255,0.08)', top: -60, right: -40,
+  },
+  heroEye: { fontSize: 10, letterSpacing: 3, color: 'rgba(255,255,255,0.6)', marginBottom: 6 },
+  heroTitle: { fontSize: 30, fontWeight: '900', color: '#fff', lineHeight: 36, marginBottom: 20 },
+
+  tabs: { flexDirection: 'row', backgroundColor: 'rgba(255,255,255,0.15)', borderRadius: 14, padding: 4 },
+  tab: { flex: 1, paddingVertical: 8, borderRadius: 10, alignItems: 'center' },
+  tabActive: { backgroundColor: '#fff' },
+  tabText: { fontSize: 12, color: 'rgba(255,255,255,0.75)', fontWeight: '600' },
+  tabTextActive: { color: '#007BFF', fontWeight: '800' },
+
+  formCard: {
+    backgroundColor: '#fff', marginHorizontal: 16, borderRadius: 20,
+    padding: 20, marginBottom: 24,
+    shadowColor: '#007BFF', shadowOffset: { width: 0, height: 6 },
+    shadowOpacity: 0.08, shadowRadius: 16, elevation: 5,
+  },
+  pickerBox: {
+    backgroundColor: '#f8f9ff',
+    borderRadius: 12,
+    marginTop: 6,
+    marginBottom: 12,
+    overflow: 'hidden',
+  },
+  fieldRow: { flexDirection: 'row', alignItems: 'center', paddingVertical: 10 },
+  fieldDot: {
+    width: 10, height: 10, borderRadius: 5,
+    backgroundColor: '#007BFF', marginRight: 14,
+  },
+  fieldDotDest: { backgroundColor: '#ff6b35' },
+  fieldDivider: { height: 1, backgroundColor: '#f0f0f0', marginLeft: 24, marginVertical: 2 },
+  fieldInner: { flex: 1 },
+  fieldLabel: { fontSize: 11, color: '#aaa', marginBottom: 2 },
+  fieldValue: { fontSize: 15, fontWeight: '700', color: '#0a0a1a' },
+
+  dateRow: { flexDirection: 'row', marginTop: 16, backgroundColor: '#f8f9ff', borderRadius: 12, padding: 14 },
+  dateBox: { flex: 1 },
+  dateSep: { width: 1, backgroundColor: '#e0e0e0', marginHorizontal: 12 },
+  dateValue: { fontSize: 14, fontWeight: '700', color: '#0a0a1a', marginTop: 2 },
+
+  searchBtn: {
+    backgroundColor: '#007BFF', borderRadius: 14, paddingVertical: 15,
+    alignItems: 'center', marginTop: 16,
+  },
+  searchBtnText: { color: '#fff', fontSize: 15, fontWeight: '800', letterSpacing: 0.5 },
+
+  section: { paddingLeft: 22, marginBottom: 8 },
+  sectionTitle: { fontSize: 18, fontWeight: '800', color: '#0a0a1a', marginBottom: 14 },
+  placeScroll: { paddingRight: 22 },
+  placeCard: {
+    width: width * 0.62, height: 160, borderRadius: 18,
+    overflow: 'hidden', marginRight: 14,
+  },
+  placeImg: { width: '100%', height: '100%' },
+  placeOverlay: {
+    position: 'absolute', bottom: 0, left: 0, right: 0,
+    padding: 14, backgroundColor: 'rgba(0,0,0,0.32)',
+  },
+  placeName: { fontSize: 15, fontWeight: '800', color: '#fff' },
+  placeSub: { fontSize: 11, color: 'rgba(255,255,255,0.75)', marginTop: 2 },
 });
