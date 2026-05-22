@@ -166,8 +166,9 @@ export default function DashboardV1() {
             ))}
           </ScrollView>
         </View>
-  
+        <View style={{ height: 16 }} />
       </ScrollView>
+        <BottomBar activeTab={activeTab} onTabPress={setActiveTab} />
     </SafeAreaView>
   );
 }
