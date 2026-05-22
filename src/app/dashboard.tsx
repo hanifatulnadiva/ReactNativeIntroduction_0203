@@ -19,6 +19,14 @@ export default function DashboardV1() {
     { key: 'oneway', label: 'One Way' },
     { key: 'multi', label: 'Multi City' },
   ] as const;
+  const [fromCity, setFromCity] = useState('NYC');
+    const [toCity, setToCity] = useState('LDN');
+  
+    const [departureDate, setDepartureDate] = useState(new Date());
+    const [returnDate, setReturnDate] = useState(new Date());
+  
+    const [showDeparture, setShowDeparture] = useState(false);
+    const [showReturn, setShowReturn] = useState(false);
   
   return (
     <SafeAreaView >
