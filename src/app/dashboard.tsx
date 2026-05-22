@@ -89,6 +89,61 @@ export default function DashboardV1() {
               <Picker.Item label="Singapore (SIN)" value="SIN" />
             </Picker>
           </View>
+          <View style={styles.dateRow}>
+
+          <TouchableOpacity
+            style={styles.dateBox}
+            onPress={() => setShowDeparture(true)}>
+            <Text style={styles.fieldLabel}>Departure</Text>
+
+            <Text style={styles.dateValue}>
+              {departureDate.toDateString()}
+            </Text>
+          </TouchableOpacity>
+
+            <View style={styles.dateSep} />
+
+            <TouchableOpacity
+              style={styles.dateBox}
+              onPress={() => setShowReturn(true)}
+            >
+              <Text style={styles.fieldLabel}>Return</Text>
+
+              <Text style={styles.dateValue}>
+                {returnDate.toDateString()}
+              </Text>
+            </TouchableOpacity>
+
+          </View>
+
+          {showDeparture && (
+            <DateTimePicker
+              value={departureDate}
+              mode="date"
+              display="default"
+              onChange={(event, selectedDate) => {
+                setShowDeparture(false);
+
+                if (selectedDate) {
+                  setDepartureDate(selectedDate);
+                }
+              }}/>
+          )}
+
+          {showReturn && (
+            <DateTimePicker
+              value={returnDate}
+              mode="date"
+              display="default"
+              onChange={(event, selectedDate) => {
+                setShowReturn(false);
+                if (selectedDate) {
+                  setReturnDate(selectedDate);
+                }
+              }}
+            />
+          )}
+
   
       </ScrollView>
     </SafeAreaView>
