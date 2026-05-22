@@ -1,0 +1,31 @@
+import React, { useState } from 'react';
+import {View,Text,ScrollView,TouchableOpacity,StyleSheet,Dimensions,Image,} from 'react-native';
+import { SafeAreaView } from 'react-native-safe-area-context';
+import { useLocalSearchParams } from 'expo-router';
+import BottomBar from '../component/navbar';
+import { Picker } from '@react-native-picker/picker';
+import DateTimePicker from '@react-native-community/datetimepicker';
+
+const { width } = Dimensions.get('window');
+type TabKey = 'home' | 'explore' | 'form' | 'profile';
+
+export default function DashboardV1() {
+  const { username } = useLocalSearchParams<{ username: string }>();
+  const [activeTab, setActiveTab] = useState<TabKey>('home');
+  const [tripType, setTripType] = useState<'round' | 'oneway' | 'multi'>('round');
+
+  const tripTabs = [
+    { key: 'round', label: 'Round Trip' },
+    { key: 'oneway', label: 'One Way' },
+    { key: 'multi', label: 'Multi City' },
+  ] as const;
+  
+  return (
+    <SafeAreaView >
+    </SafeAreaView>
+  );
+}
+
+const styles = StyleSheet.create({
+  
+});
