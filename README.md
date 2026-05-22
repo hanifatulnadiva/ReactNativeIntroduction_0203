@@ -54,3 +54,19 @@ Join our community of developers creating universal apps.
 
 - [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
 - [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+
+
+## DOKUMENTASI TEORI
+|INDEX|HALAMAN FORM|
+|---|---|
+|<img width="1206" height="2533" alt="Screenshot_20260522_165647" src="https://github.com/user-attachments/assets/3994cb14-7270-46d4-8b02-7ff27eaaf025" />|<img width="1206" height="2533" alt="Screenshot_20260522_165621" src="https://github.com/user-attachments/assets/1463a235-a85f-4154-ab4e-1d936716a5ff" />|
+## DOKUMENTASI PRAKTIKUM
+|LOGIN|DASHBOARD|
+|--|---|
+|<img width="1206" height="2533" alt="Screenshot_20260523_013058" src="https://github.com/user-attachments/assets/54f99717-a93c-4e4e-a796-399d4615d4d7" />|<img width="1206" height="2533" alt="Screenshot_20260523_013200" src="https://github.com/user-attachments/assets/af0c837a-375b-44b7-9430-436174e2f78e" />|
+|<img width="1206" height="2533" alt="Screenshot_20260523_013216" src="https://github.com/user-attachments/assets/d97ef7e1-790a-4cad-8e7d-f7ad0847adbc" />|<img width="1206" height="2533" alt="Screenshot_20260523_013237" src="https://github.com/user-attachments/assets/b0d3edb0-5216-4888-8565-d4fa72905e9d" />|
+
+
+
+
+
