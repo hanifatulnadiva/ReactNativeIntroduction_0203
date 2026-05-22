@@ -29,7 +29,18 @@ export default function DashboardV1() {
     const [showReturn, setShowReturn] = useState(false);
   
   return (
-    <SafeAreaView >
+    <SafeAreaView style={styles.safe}>
+      <ScrollView showsVerticalScrollIndicator={false} contentContainerStyle={styles.scroll}>
+        <View style={styles.header}>
+          <View>
+            <Text style={styles.greet}>Selamat Datang</Text>
+            <Text style={styles.username}>{username ?? 'Traveler'}</Text>
+          </View>
+          <View style={styles.avatar}>
+            <Text style={styles.avatarText}>{username?.charAt(0).toUpperCase() ?? 'T'}</Text>
+          </View>
+        </View>
+      </ScrollView>
     </SafeAreaView>
   );
 }
