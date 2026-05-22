@@ -59,6 +59,37 @@ export default function DashboardV1() {
             ))}
           </View>
         </View>
+
+        <View style={styles.formCard}>
+          <Text style={styles.fieldLabel}>From (Location) </Text>
+          <View style={styles.pickerBox}>
+            <Picker
+              selectedValue={fromCity}
+              onValueChange={(itemValue) => setFromCity(itemValue)}
+            >
+              <Picker.Item label="New York (NYC)" value="NYC" />
+              <Picker.Item label="Jakarta (CGK)" value="CGK" />
+              <Picker.Item label="Tokyo (HND)" value="HND" />
+              <Picker.Item label="Paris (CDG)" value="CDG" />
+            </Picker>
+          </View>
+  
+          <View style={styles.fieldDivider} />
+  
+          <Text style={styles.fieldLabel}>To (Destinasi)</Text>
+  
+          <View style={styles.pickerBox}>
+            <Picker
+              selectedValue={toCity}
+              onValueChange={(itemValue) => setToCity(itemValue)}
+            >
+              <Picker.Item label="London (LDN)" value="LDN" />
+              <Picker.Item label="Swiss (ZRH)" value="ZRH" />
+              <Picker.Item label="Dubai (DXB)" value="DXB" />
+              <Picker.Item label="Singapore (SIN)" value="SIN" />
+            </Picker>
+          </View>
+  
       </ScrollView>
     </SafeAreaView>
   );
