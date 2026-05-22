@@ -148,6 +148,24 @@ export default function DashboardV1() {
           </TouchableOpacity>
 
         </View>
+        <View style={styles.section}>
+          <Text style={styles.sectionTitle}>Popular Places</Text>
+          <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.placeScroll}>
+            {[
+              { name: 'London', sub: 'United Kingdom', uri: 'https://i.pinimg.com/736x/d9/73/ae/d973aeb85c4573f72d1a14c1fd793321.jpg' },
+              { name: 'Paris', sub: 'France', uri: 'https://i1-c.pinimg.com/736x/29/aa/0e/29aa0ef76f88b78fd789a128abd87a83.jpg' },
+              {name: 'Swiss', sub:'Switzerland', uri:'https://i.pinimg.com/736x/49/7f/76/497f7620c9ee7337cf2c47fa1e6a1080.jpg'},
+            ].map((p, i) => (
+              <View key={i} style={styles.placeCard}>
+                <Image source={{ uri: p.uri }} style={styles.placeImg} resizeMode="cover" />
+                <View style={styles.placeOverlay}>
+                  <Text style={styles.placeName}>{p.name}</Text>
+                  <Text style={styles.placeSub}>{p.sub}</Text>
+                </View>
+              </View>
+            ))}
+          </ScrollView>
+        </View>
   
       </ScrollView>
     </SafeAreaView>
