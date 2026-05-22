@@ -40,6 +40,25 @@ export default function DashboardV1() {
             <Text style={styles.avatarText}>{username?.charAt(0).toUpperCase() ?? 'T'}</Text>
           </View>
         </View>
+        <View style={styles.heroCard}>
+          <View style={styles.heroGlowTop} />
+          <Text style={styles.heroEye}>WHERE TO?</Text>
+          <Text style={styles.heroTitle}>Book your{'\n'}next Flight</Text>
+
+          <View style={styles.tabs}>
+            {tripTabs.map(t => (
+              <TouchableOpacity
+                key={t.key}
+                style={[styles.tab, tripType === t.key && styles.tabActive]}
+                onPress={() => setTripType(t.key)}
+              >
+                <Text style={[styles.tabText, tripType === t.key && styles.tabTextActive]}>
+                  {t.label}
+                </Text>
+              </TouchableOpacity>
+            ))}
+          </View>
+        </View>
       </ScrollView>
     </SafeAreaView>
   );
