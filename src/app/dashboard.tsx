@@ -143,7 +143,11 @@ export default function DashboardV1() {
               }}
             />
           )}
+          <TouchableOpacity style={styles.searchBtn}>
+            <Text style={styles.searchBtnText}>Search Flights</Text>
+          </TouchableOpacity>
 
+        </View>
   
       </ScrollView>
     </SafeAreaView>
